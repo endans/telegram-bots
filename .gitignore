@@ -1,0 +1,52 @@
+# === SECRETS (JANGAN PERNAH DI-COMMIT!) ===
+.env
+*.env
+.env.*
+
+# === DATA SENSITIF ===
+# File absensi berisi nama & ID teknisi
+rekap_absen.xlsx
+*.xlsx
+
+# File CSV laporan (bisa berisi data pelanggan)
+*_report.csv
+ikr_installation_report.csv
+
+# Foto sementara dari bot
+temp_*.jpg
+temp_*.png
+downloads/
+~/BALAP/
+
+# === LOG FILES ===
+*.log
+*.err
+logs/
+Log/
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === VIRTUAL ENVIRONMENT ===
+venv/
+.venv/
+env/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
